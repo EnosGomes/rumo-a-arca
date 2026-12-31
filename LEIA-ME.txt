@@ -1,0 +1,18 @@
+RUMO À ARCA - quiz bíblico em equipes
+
+COMO ABRIR
+1. Extraia o zip inteiro (botão direito > Extrair tudo).
+2. Abra a pasta e clique duas vezes em index.html.
+Funciona sem internet. Não abra o index.html de dentro do zip: ele precisa das pastas ao lado.
+
+ARQUIVOS
+index.html         as telas do jogo
+css/estilo.css     cores, tamanhos e animações
+js/perguntas.js    as 180 perguntas (mude aqui para trocar ou corrigir)
+js/jogo.js         regras, sons, desenhos e intro
+js/tema.js         modo claro e escuro
+fontes/            letras do jogo
+
+PARA MUDAR PERGUNTAS
+Abra js/perguntas.js no Bloco de Notas. Nas de escolher, a primeira opção é sempre a certa.
+Mantenha 10 perguntas em cada nível e não apague aspas, vírgulas nem colchetes.
